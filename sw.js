@@ -65,7 +65,7 @@ async function _doSync() {
   if (failed) throw new Error('retry');   /* يعيد المتصفح المحاولة تلقائياً */
 }
 
-const SHELL = 'app-shell-v4';
+const SHELL = 'app-shell-v5';
 self.addEventListener('install', e => {
   /* تخزين ملفات التطبيق الأساسية كل ملف على حدة: فشل ملف واحد لا يمنع تخزين الباقي */
   const files = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-maskable-192.png', 'icon-maskable-512.png'];
