@@ -1,14 +1,8 @@
-[
-  {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
-    "target": {
-      "namespace": "مصنف كاش",
-      "package_name": "com.example.mostafa",
-      "sha256_cert_fingerprints": [
-        "AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99:AA:BB:CC:DD:EE:FF:00:11:22:33:44:55:66:77:88:99"
-      ]
-    }
-  }
-]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.almsnfmnyr5_ship_it.twa",
+        "sha256_cert_fingerprints": ["45:92:EC:06:3B:80:56:47:36:0B:2A:2F:A4:4F:80:F0:05:2B:DC:F1:2F:3C:51:E7:A8:5C:D2:DA:3E:9B:A1:D6"]
+      }
+    }]
