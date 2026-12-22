@@ -3034,7 +3034,7 @@ document.head.appendChild(st);
 const wh=document.querySelector('.wallet-header');
 if(wh){
  const br=document.createElement('div');br.className='u-brand';
- br.innerHTML=`<div class="u-logo"><b>🛡️</b>${WN}</div><span id="uGreet"></span>`;wh.prepend(br);
+ br.innerHTML=`<div class="u-logo"><b>🛎️</b>${WN}</div><span id="uGreet"></span>`;wh.prepend(br);
  [[70,-20,-20,0],[40,60,10,1.5],[90,-30,70,3]].forEach(([s,t,l,d])=>{const o=document.createElement('span');o.className='u-orb';o.style.cssText=`width:${s}px;height:${s}px;top:${t}px;left:${l}%;animation-delay:${d}s`;wh.appendChild(o)});
  wh.addEventListener('pointermove',e=>{const r=wh.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;wh.style.transform=`perspective(700px) rotateY(${x*8}deg) rotateX(${-y*8}deg)`});
  ['pointerleave','pointerup'].forEach(ev=>wh.addEventListener(ev,()=>wh.style.transform=''));
@@ -3111,7 +3111,7 @@ wrap('openServiceModal',a=>{
 /* إيصال كصورة بهوية المحفظة */
 wrap('showTransactionDetails',a=>{
  const tx=a[0],bd=$('modalBody');if(!bd||!bd.firstElementChild)return;
- const br=document.createElement('div');br.style.cssText='text-align:center;font-weight:800;color:var(--primary-dark);font-size:15px';br.textContent='🛡️ '+WN;
+ const br=document.createElement('div');br.style.cssText='text-align:center;font-weight:800;color:var(--primary-dark);font-size:15px';br.textContent='🛎️ '+WN;
  bd.firstElementChild.prepend(br);
  const b=document.createElement('button');b.textContent='🖼️ حفظ / مشاركة الإيصال كصورة';b.style.background='#10b981';b.onclick=()=>receiptImg(tx);
  bd.firstElementChild.appendChild(b);
